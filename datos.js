@@ -115,10 +115,10 @@ const PRACTICA = {
           ]
         },
         construccion: {
-          actividad: "El docente explica la ventana de Word, el grupo Fuente y los atajos de negrita, cursiva y subrayado; los estudiantes lo repiten en su computadora.",
+          actividad: "El docente explica el proceso para aplicar las operaciones entre polinomios",
           recursos: [
           {
-            recurso: "Presentación de Canva «Conozco Word» (7 diapositivas) — demo1.3",
+            recurso: "Presentación de Canva «Polinomios» (7 diapositivas) — demo1.3",
             plataforma: "Canva",
             embed: "recursos/demo1.3/index.html",
             enlace: "recursos/demo1.3/index.html"
@@ -126,10 +126,10 @@ const PRACTICA = {
           ]
         },
         consolidacion: {
-          actividad: "Elaboran en Word la «Tarjeta de presentación» (Ficha 1) y juegan un Kahoot sobre las partes de Word y el formato de texto.",
+          actividad: "Realizar  ejercicios con polinomios grado 4 y jugar un Kahoot sobre el tema propuesto.",
           recursos: [
           {
-            recurso: "Kahoot «Conozco Word» (8 preguntas)",
+            recurso: "Kahoot «Conozco sobre polinomios» (8 preguntas)",
             plataforma: "Kahoot",
             embed: "",
             enlace: ""
@@ -140,9 +140,9 @@ const PRACTICA = {
     },
     {
       numero: 2,
-      titulo: "Decoro y organizo mis textos",
+      titulo: "Ejercicio practico sobre polinomios",
       duracion: "Semanas 2 y 3 · 4 horas pedagógicas",
-      destrezas: "IE.3.3.3. Caracteres especiales, mayúsculas/minúsculas, autoformas, viñetas y WordArt. IE.3.3.4. Copiar, cortar y pegar. IE.3.3.5. Encabezado y pie de página. IE.3.3.6. Letra capital.",
+      destrezas: "Reconoce funciones polinomiales de grado n, opera con funciones polinomiales de grado ≤4 y racionales de grado ≤3; plantea modelos matemáticos para resolver problemas aplicados a la informática; emplea el teorema de Horner y el teorema del residuo para factorizar polinomios; con la ayuda de las TIC, escribe las ecuaciones de las asíntotas, y discute la validez de sus resultados.",
       momentos: {
         anticipacion: {
           recursos: [
