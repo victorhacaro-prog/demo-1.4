@@ -92,9 +92,9 @@ const PRACTICA = {
   planificaciones: [
     {
       numero: 1,
-      titulo: "Conozco Word y doy formato a mis textos",
+      titulo: "Operaciones con polinomios",
       duracion: "Semana 1 · 2 horas pedagógicas",
-      destrezas: "IE.3.3.1. Reconocer los elementos de la interfaz de Word. IE.3.3.2. Aplicar formato al texto (tamaño, tipo, color).",
+      destrezas: "M.5.3.3. Reconoce funciones polinomiales de grado n M.5.1.40. Aplicar las operaciones entre polinomios de grados ≤4, esquema de Hörner, teorema del residuo y sus respectivas propiedades para factorizar polinomios de grados ≤4 y reescribir los polinomios.  ",
       momentos: {
         anticipacion: {
           recursos: [
